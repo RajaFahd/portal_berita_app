@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "979373718608",
+    "project_id": "portal-berita-app-d6271",
+    "storage_bucket": "portal-berita-app-d6271.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979373718608:android:ba49f77c9e43596bfe2555",
+        "android_client_info": {
+          "package_name": "com.example.portal_berita_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "979373718608-f0ldao046pnosqlflhqdk2smopdnvhun.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwypkMIIAd6vVHy6WtLVCNlgfRZT8CuPc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "979373718608-f0ldao046pnosqlflhqdk2smopdnvhun.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
